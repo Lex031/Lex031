@@ -23,4 +23,4 @@ I am a student passionate about learning, building, and mostly web & application
 - **Tech Stack:** JavaScript, HTML5, CSS
 
 #### Connect With Me
-- **Email:** longx1313@gmail.com
+- **Email:** l.p.e.p.a.vanstiphout@gmail.com
